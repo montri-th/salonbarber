@@ -1,0 +1,160 @@
+{
+ "registryId": "research.TH.salon_barber",
+ "datasetKey": "salonBarber",
+ "datasetName": "CityMETER Salon and Barber Thailand",
+ "nameTh": "ร้านทำผมและบาร์เบอร์",
+ "masterTitle": "CityMETER Salon & Barber Thailand — Research Master",
+ "tabs": {
+  "stores": "02_STORES",
+  "brands": "01_BRANDS",
+  "venues": "07_HOST_VENUES"
+ },
+ "id": {
+  "store": "outlet_id",
+  "brand": "brand_id"
+ },
+ "addressColumns": [
+  "address_raw"
+ ],
+ "listed": [
+  {
+   "operating_status": [
+    "source_listed"
+   ],
+   "scope_status": [
+    "approved"
+   ]
+  }
+ ],
+ "reviewFrom": [
+  "operating_status",
+  "scope_status"
+ ],
+ "reviewWords": {
+  "review": "scope"
+ },
+ "segments": [
+  {
+   "key": "regional",
+   "th": "ร้านทำผมในภูมิภาค",
+   "short": "ภูมิภาค",
+   "en": "Regional salons",
+   "shortEn": "Regional",
+   "when": [
+    {
+     "segment": [
+      "Regional salon",
+      "Regional salon / barber hybrid"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "barber",
+   "th": "บาร์เบอร์และร้านตัดผมชาย",
+   "short": "บาร์เบอร์",
+   "en": "Barbers and men’s grooming",
+   "shortEn": "Barbers",
+   "when": [
+    {
+     "segment": [
+      "Barber / men grooming",
+      "Barber / men’s grooming",
+      "barber",
+      "barber_chain"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "specialist",
+   "th": "ร้านเฉพาะทาง (ญี่ปุ่น เกาหลี ทำสี)",
+   "short": "เฉพาะทาง",
+   "en": "Specialists (Japanese, Korean, colour)",
+   "shortEn": "Specialist",
+   "when": [
+    {
+     "segment": [
+      "Japanese / Korean / color specialist",
+      "hair_color_specialist"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "family",
+   "th": "ร้านตัดผมเด็กและตัดผมด่วน",
+   "short": "เด็กและด่วน",
+   "en": "Kids and express haircuts",
+   "shortEn": "Kids/express",
+   "when": [
+    {
+     "segment": [
+      "Express haircut",
+      "Kids / family"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "salon",
+   "th": "ร้านทำผม",
+   "short": "ร้านทำผม",
+   "en": "Hair salons",
+   "shortEn": "Salons",
+   "when": [
+    {
+     "segment": [
+      "Hair salon / head spa",
+      "Salon / hybrid",
+      "Salon / unisex hair",
+      "full_service_salon",
+      "hair salon",
+      "premium_salon"
+     ]
+    }
+   ]
+  },
+  {
+   "key": "other",
+   "th": "ร้านอื่นในทะเบียน",
+   "short": "อื่น ๆ",
+   "en": "Other listings",
+   "shortEn": "Other",
+   "rest": true
+  }
+ ],
+ "point": {
+  "strict": true,
+  "own": [
+   "explicit_source_point",
+   "publisher_point_unverified",
+   "publisher_branch_point_not_field_verified",
+   "osm_element_matched"
+  ],
+  "host": [
+   "host_venue_linked"
+  ]
+ },
+ "venueLinks": [
+  {
+   "id": "host_venue_id",
+   "status": "host_join_status",
+   "ok": [
+    "unique_registry_name_with_source_host_context"
+   ]
+  }
+ ],
+ "personLabel": "ร้านทำผม (ไม่แสดงชื่อบุคคล)",
+ "grain": "one listing of the research master (02_STORES): a hair-salon or barber branch a source lists — a brand's own page, a booking page or a supplier's salon list — not a field-verified shopfront",
+ "countRuleTh": "นับหนึ่งรายการต่อสาขาร้านทำผมหรือร้านตัดผมที่แหล่งยังระบุ ที่ระบุจังหวัดได้ ไม่รวมรายการที่ทะเบียนวิจัยพักไว้และรายการในอดีต",
+ "countRuleEn": "One count per hair-salon or barber branch a source still lists, with a province; held and historical listings are not counted.",
+ "limitations": [
+  "Listings are source observations (brands' own pages, booking pages and suppliers' salon lists), not field-verified operating hair salons and barbers.",
+  "Coverage is what the research collected, not a census of every one of the hair salons and barbers in Thailand.",
+  "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+  "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
+  "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
+  "Do not infer sales, footfall, income or demand from presence."
+ ]
+}

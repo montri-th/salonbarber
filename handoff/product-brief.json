@@ -1,0 +1,145 @@
+{
+  "schemaVersion": "1.3.0",
+  "documentType": "product-brief",
+  "productId": "citymeter-salon-barber",
+  "productVersion": "0.1.0",
+  "updatedOn": "2026-12-24",
+  "language": "th-TH",
+  "languages": [
+    "th",
+    "en"
+  ],
+  "productName": "CityMETER · Salon and Barber",
+  "repository": "https://github.com/montri-th/salonbarber",
+  "liveUrl": "https://montri-th.github.io/salonbarber/",
+  "citymeterPagesUrl": "https://citymeter.pages.dev/salonbarber/",
+  "releaseTag": "20261224-r1",
+  "delivery": {
+    "cacheTag": "?v=20261224-r1"
+  },
+  "shell": {
+    "name": "citymeter-shell",
+    "version": "0.7.7"
+  },
+  "builtFrom": {
+    "repository": "https://github.com/montri-th/opticalshops",
+    "productVersion": "0.1.9",
+    "commit": "e5bc53c002af6dfe8f55495b0e17c021c38ab008",
+    "recipe": "montri-th/CityMETER docs/new-demo/STARTER.md (archetype brand-shops)"
+  },
+  "registry": {
+    "datasetId": "research.TH.salon_barber",
+    "datasetGroup": "Location",
+    "productDatasetId": null,
+    "codecDataset": "salonBarber (proposal; production has no dataset of this kind yet)"
+  },
+  "request": "At the owner's request (2026-12-24): a demo web for every dataset that has a research master.",
+  "productStatement": "PRODUCT_STATEMENT.md",
+  "job": "ถ้าจะเปิดร้านทำผมที่นี่ จะอยู่ข้างใคร — see which hair salon brands already stand in a neighbourhood or venue before choosing a site",
+  "rowScopes": {
+    "rows": "the focused selection: pins, counters, table",
+    "scopeRows": "filters before any area selection: the first finding's denominator, the choropleth, the charts, exclusive/shared",
+    "cohorts": {
+      "listed": 650,
+      "review": 172,
+      "default": "listed"
+    }
+  },
+  "firstAha": {
+    "rule": "share of distinct brands held by the three registry neighbourhoods with most brands (union, a brand counted once), per selection",
+    "fixtures": {
+      "areas": [
+        "CMN-TH-0001",
+        "CMN-TH-X19C4E42927",
+        "CMN-TH-XE4EE678023"
+      ],
+      "names": [
+        "สยาม",
+        "ราชประสงค์–ชิดลม",
+        "รังสิต–ฟิวเจอร์พาร์ค"
+      ],
+      "brands": 29,
+      "totalBrands": 377,
+      "outlets": 41,
+      "totalOutlets": 650
+    },
+    "camera": "city preset (pitch 56, bearing 28) framing the three, the bottom edge above the legend (pitchedPadding)"
+  },
+  "data": {
+    "master": {
+      "title": "CityMETER Salon & Barber Thailand — Research Master",
+      "tab": "02_STORES",
+      "exportSha256": "9ab7588a54212836dff850ea995095c5e25145246381416356339ce9ab7b9170",
+      "exportedOn": "2026-12-24",
+      "rows": 822
+    },
+    "countRule": {
+      "th": "นับหนึ่งรายการต่อสาขาร้านทำผมหรือร้านตัดผมที่แหล่งยังระบุ ที่ระบุจังหวัดได้ ไม่รวมรายการที่ทะเบียนวิจัยพักไว้และรายการในอดีต",
+      "en": "One count per hair-salon or barber branch a source still lists, with a province; held and historical listings are not counted."
+    },
+    "files": {
+      "data/shops.json": "3a51f44205d6866e5358394c41e76be74f57098bb678b7230eb6983473b671b1",
+      "data/neighborhoods.geojson": "60549df8f4de0acb268c1fed4e98bbb64e6aed9509398f802030ea8b4c8743f3",
+      "data/provinces.geojson": "0a8a515616bc343e7298d7c7172b47c823906bd7a07e3beee4973a2822debe69",
+      "data/venue-buildings.geojson": "8a4c0165a3ba6cced6758442a84315b23322d0fb05c7a79b3810d64d9c0a2174",
+      "data/brand-logos.json": "441c9787fa94d9d0b81616d7eb06fc1b1904bc81a3ce5c74c8fba97024dd8905",
+      "data/venue-logos.json": "cca92a0f51b0cce79bf5e2a31414e4e471b762bbafb9591859ba3ad7686e2e0e"
+    },
+    "counts": {
+      "records": 822,
+      "listed": 650,
+      "review": {
+        "historical": 6,
+        "held": 148,
+        "no_province": 17,
+        "scope": 1
+      },
+      "listedPlaced": 296,
+      "placedBy": {
+        "venue": 128,
+        "own": 168
+      },
+      "brands": 377,
+      "provinces": 39,
+      "venues": 80,
+      "neighbourhoods": 59,
+      "listedInNeighbourhoods": 152,
+      "segments": {
+        "barber": 155,
+        "salon": 399,
+        "specialist": 39,
+        "regional": 44,
+        "family": 13
+      }
+    },
+    "checkedRange": [
+      "2026-11-03",
+      "2026-11-07"
+    ],
+    "exportedOn": "2026-12-24"
+  },
+  "areaContext": {
+    "measure": "population",
+    "kind": "pack",
+    "path": "../administrativearea/data/trend/population-pack/<CODE>.json",
+    "th": "คนในทะเบียน",
+    "en": "Registered population",
+    "rule": "context for the area, never a number of customers; no forecast; one definition per line"
+  },
+  "notPublished": [
+    "telephone numbers",
+    "street addresses",
+    "personal names",
+    "researcher notes",
+    "links into the research workspace",
+    "brand and venue logos (this release)"
+  ],
+  "limitations": [
+    "Listings are source observations (brands' own pages, booking pages and suppliers' salon lists), not field-verified operating hair salons and barbers.",
+    "Coverage is what the research collected, not a census of every one of the hair salons and barbers in Thailand.",
+    "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+    "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
+    "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
+    "Do not infer sales, footfall, income or demand from presence."
+  ]
+}
