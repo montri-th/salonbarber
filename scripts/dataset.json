@@ -125,7 +125,6 @@
   }
  ],
  "point": {
-  "strict": true,
   "own": [
    "explicit_source_point",
    "publisher_point_unverified",
@@ -134,6 +133,13 @@
   ],
   "host": [
    "host_venue_linked"
+  ],
+  "unverified": [
+   "not_collected"
+  ],
+  "rejected": [
+   "conflicting_publisher_points_identity_hold",
+   "publisher_point_address_conflict_not_canonical"
   ]
  },
  "venueLinks": [
@@ -145,6 +151,21 @@
    ]
   }
  ],
+ "logos": {
+  "status": {
+   "collected": "own",
+   "not_collected": "none",
+   "not_found": "none",
+   "needs_review": "unsettled"
+  },
+  "rolePattern": "(?:\\| role=|^)(brand_primary|shared_chain_banner|ตราหลัก)",
+  "roles": {
+   "brand_primary": "brand",
+   "ตราหลัก": "brand",
+   "shared_chain_banner": "shared_banner"
+  },
+  "darkPattern": "Preferred display surface: dark|พื้นแนะนำ: dark"
+ },
  "personLabel": "ร้านทำผม (ไม่แสดงชื่อบุคคล)",
  "grain": "one listing of the research master (02_STORES): a hair-salon or barber branch a source lists — a brand's own page, a booking page or a supplier's salon list — not a field-verified shopfront",
  "countRuleTh": "นับหนึ่งรายการต่อสาขาร้านทำผมหรือร้านตัดผมที่แหล่งยังระบุ ที่ระบุจังหวัดได้ ไม่รวมรายการที่ทะเบียนวิจัยพักไว้และรายการในอดีต",
@@ -152,7 +173,7 @@
  "limitations": [
   "Listings are source observations (brands' own pages, booking pages and suppliers' salon lists), not field-verified operating hair salons and barbers.",
   "Coverage is what the research collected, not a census of every one of the hair salons and barbers in Thailand.",
-  "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+  "A point is the one the research master selected for the listing from its source, the reference point of the place the listing stands in, or a point the master records without having selected it (drawn as “position not verified”) — never a surveyed entrance or unit.",
   "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
   "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
   "Do not infer sales, footfall, income or demand from presence."

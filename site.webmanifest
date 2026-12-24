@@ -1,7 +1,7 @@
 {
   "name": "Salon and Barber · CityMETER",
   "short_name": "Salon and Barber",
-  "description": "ถ้าจะเปิดร้านทำผมที่นี่ จะอยู่ข้างใคร — แผนที่ 3 มิติของร้านทำผมทั่วไทย",
+  "description": "ถ้าจะเปิดร้านทำผมที่นี่ จะอยู่ข้างใคร — แผนที่ 3 มิติของรายการร้านทำผมในทะเบียนวิจัย CityMETER",
   "lang": "th",
   "start_url": "./",
   "scope": "./",

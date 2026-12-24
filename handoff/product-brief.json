@@ -2,8 +2,8 @@
   "schemaVersion": "1.3.0",
   "documentType": "product-brief",
   "productId": "citymeter-salon-barber",
-  "productVersion": "0.1.0",
-  "updatedOn": "2026-12-24",
+  "productVersion": "0.2.0",
+  "updatedOn": "2026-12-25",
   "language": "th-TH",
   "languages": [
     "th",
@@ -13,13 +13,13 @@
   "repository": "https://github.com/montri-th/salonbarber",
   "liveUrl": "https://montri-th.github.io/salonbarber/",
   "citymeterPagesUrl": "https://citymeter.pages.dev/salonbarber/",
-  "releaseTag": "20261224-r1",
+  "releaseTag": "20261225-r1",
   "delivery": {
-    "cacheTag": "?v=20261224-r1"
+    "cacheTag": "?v=20261225-r1"
   },
   "shell": {
     "name": "citymeter-shell",
-    "version": "0.7.7"
+    "version": "0.7.8"
   },
   "builtFrom": {
     "repository": "https://github.com/montri-th/opticalshops",
@@ -40,11 +40,22 @@
     "rows": "the focused selection: pins, counters, table",
     "scopeRows": "filters before any area selection: the first finding's denominator, the choropleth, the charts, exclusive/shared",
     "cohorts": {
-      "listed": 650,
-      "review": 172,
-      "default": "listed"
-    }
+      "all": 822,
+      "listed": 667,
+      "review": 155,
+      "default": "all"
+    },
+    "totals": "area totals, brand counts and the first finding leave out duplicates and parts of a listed place (nonAdditive)"
   },
+  "everyListing": {
+    "rule": "every listing of the research register is shown with its status (at the owner's request, release 0.2.0)",
+    "records": 822,
+    "passTheCountRule": 667,
+    "withoutAProvince": 33,
+    "outOfTotals": 0,
+    "positionNotVerified": 3
+  },
+  "areaMeasure": "brands; one brand's outlets when the filters leave exactly one brand (at the owner's request, release 0.2.0); an area at zero gets no map label",
   "firstAha": {
     "rule": "share of distinct brands held by the three registry neighbourhoods with most brands (union, a brand counted once), per selection",
     "fixtures": {
@@ -59,18 +70,36 @@
         "รังสิต–ฟิวเจอร์พาร์ค"
       ],
       "brands": 29,
-      "totalBrands": 377,
-      "outlets": 41,
-      "totalOutlets": 650
+      "totalBrands": 413,
+      "listings": 43,
+      "totalListings": 822
     },
     "camera": "city preset (pitch 56, bearing 28) framing the three, the bottom edge above the legend (pitchedPadding)"
+  },
+  "venueCampus": {
+    "rule": "a listing in a mall shows every building of the mall's checked site (at the owner's request, release 0.2.0)",
+    "module": "js/shell/venue-campus.js",
+    "ownedBy": "the shared shell (citymeter-shell 0.7.8): never edited in one repository",
+    "sites": {
+      "path": "../shoppingcenter/data/venue-sites.json",
+      "from": "CityMETER · Shopping Center",
+      "count": 394,
+      "checked": [
+        "2026-11-06",
+        "2026-12-16"
+      ]
+    },
+    "buildings": "the basemap's OpenStreetMap buildings; CityMETER's own only where OpenStreetMap has none",
+    "heights": "basemap or modelled heights, for the picture: not a measurement",
+    "notDrawn": "a shop's unit inside the mall",
+    "withoutASite": "the building the mall's own point stands in"
   },
   "data": {
     "master": {
       "title": "CityMETER Salon & Barber Thailand — Research Master",
       "tab": "02_STORES",
-      "exportSha256": "9ab7588a54212836dff850ea995095c5e25145246381416356339ce9ab7b9170",
-      "exportedOn": "2026-12-24",
+      "exportSha256": "2b3f6e47d48d508d3fef57b824a3df0cfe33ca440e9e9773102e6f58e061028e",
+      "exportedOn": "2026-12-25",
       "rows": 822
     },
     "countRule": {
@@ -78,45 +107,57 @@
       "en": "One count per hair-salon or barber branch a source still lists, with a province; held and historical listings are not counted."
     },
     "files": {
-      "data/shops.json": "3a51f44205d6866e5358394c41e76be74f57098bb678b7230eb6983473b671b1",
-      "data/neighborhoods.geojson": "60549df8f4de0acb268c1fed4e98bbb64e6aed9509398f802030ea8b4c8743f3",
-      "data/provinces.geojson": "0a8a515616bc343e7298d7c7172b47c823906bd7a07e3beee4973a2822debe69",
-      "data/venue-buildings.geojson": "8a4c0165a3ba6cced6758442a84315b23322d0fb05c7a79b3810d64d9c0a2174",
-      "data/brand-logos.json": "441c9787fa94d9d0b81616d7eb06fc1b1904bc81a3ce5c74c8fba97024dd8905",
-      "data/venue-logos.json": "cca92a0f51b0cce79bf5e2a31414e4e471b762bbafb9591859ba3ad7686e2e0e"
+      "data/shops.json": "8c7aec419d53ff69bf47d8b82a5ca0b299ed7065b46db71b9382cbf753b559ab",
+      "data/neighborhoods.geojson": "86966bcd0296d14a3b1c7700dfdff77cc99f2d9e3ec1229e672de9b8a50e3486",
+      "data/provinces.geojson": "4402ac8a11e804e19785db36f01ec362dee808b31b4ed7727f065a9a6be7cf1c",
+      "data/venue-buildings.geojson": "0e0f053e8a68b6b7fd8b58592be1e36d46d815cad7640f9a974dbf8ece31b664",
+      "data/brand-logos.json": "0c01efd1b34052aadcf0661ccbe311a63f808ff8f5dc0213b293a1cc74fe834b",
+      "data/venue-logos.json": "57265f28aeccce1bb61a6ca2ba235902fa54f2593ca721331fda8df3d6e79569",
+      "assets/brand-logos.svg": "b57ca02d19236cd5766841a417d4631e6ccef027c54a99fd60dd7029d3dd6b83",
+      "assets/venue-logos.svg": "de5eeb2bc59580d61047bf09db27ff10e9109a7332e53c4ada46b15c2ec9908e",
+      "assets/brand-logos-manifest.json": "851a285e60f570a825919242a29f3e80c2995167638a74bb5d7b3ee0374cb67a"
     },
     "counts": {
       "records": 822,
-      "listed": 650,
+      "listed": 667,
+      "waiting": 155,
+      "withProvince": 789,
+      "outOfTotals": 0,
+      "placed": 321,
+      "placedBy": {
+        "venue": 143,
+        "own": 175,
+        "unverified": 3
+      },
+      "brands": 413,
+      "listedBrands": 389,
+      "provinces": 44,
+      "venues": 80,
+      "neighbourhoods": 60,
+      "inNeighbourhoods": 162,
+      "segments": {
+        "salon": 523,
+        "barber": 173,
+        "specialist": 39,
+        "family": 39,
+        "regional": 48
+      },
       "review": {
         "historical": 6,
         "held": 148,
-        "no_province": 17,
         "scope": 1
-      },
-      "listedPlaced": 296,
-      "placedBy": {
-        "venue": 128,
-        "own": 168
-      },
-      "brands": 377,
-      "provinces": 39,
-      "venues": 80,
-      "neighbourhoods": 59,
-      "listedInNeighbourhoods": 152,
-      "segments": {
-        "barber": 155,
-        "salon": 399,
-        "specialist": 39,
-        "regional": 44,
-        "family": 13
       }
+    },
+    "sourceLinksWithheld": {
+      "telephone": 6,
+      "line_id": 18,
+      "account_handle": 12
     },
     "checkedRange": [
       "2026-11-03",
       "2026-11-07"
     ],
-    "exportedOn": "2026-12-24"
+    "exportedOn": "2026-12-25"
   },
   "areaContext": {
     "measure": "population",
@@ -126,18 +167,36 @@
     "en": "Registered population",
     "rule": "context for the area, never a number of customers; no forecast; one definition per line"
   },
+  "logos": {
+    "brands": {
+      "onPage": 413,
+      "withMark": 265,
+      "ownMark": 263,
+      "markOfAnotherParty": 2,
+      "notShown": {
+        "no_file_in_register": 148
+      },
+      "spriteBytes": 1590074
+    },
+    "venues": {
+      "withMark": 50,
+      "of": 80
+    },
+    "rights": "marks belong to their owners; collecting a file is not a trademark licence"
+  },
   "notPublished": [
     "telephone numbers",
     "street addresses",
+    "e-mail addresses",
+    "LINE accounts and personal accounts, also inside a source link (the site is named instead)",
     "personal names",
     "researcher notes",
-    "links into the research workspace",
-    "brand and venue logos (this release)"
+    "links into the research workspace"
   ],
   "limitations": [
     "Listings are source observations (brands' own pages, booking pages and suppliers' salon lists), not field-verified operating hair salons and barbers.",
     "Coverage is what the research collected, not a census of every one of the hair salons and barbers in Thailand.",
-    "A point is the one the research master selected for the listing from its source, or the reference point of the place the listing stands in — not a surveyed entrance or unit.",
+    "A point is the one the research master selected for the listing from its source, the reference point of the place the listing stands in, or a point the master records without having selected it (drawn as “position not verified”) — never a surveyed entrance or unit.",
     "A province read from the linked venue, the point or the address, when the master records no province label, is marked on the row.",
     "Public access to a listing does not establish a redistribution or commercial reuse right; brand marks belong to their owners.",
     "Do not infer sales, footfall, income or demand from presence."
