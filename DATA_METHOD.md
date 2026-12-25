@@ -1,6 +1,6 @@
 # Data and method
 
-CityMETER · Salon and Barber รุ่น 0.3.3 · ชุดข้อมูล Salon and Barber Thailand · แหล่ง ชีตวิจัย CityMETER (`research.TH.salon_barber` แท็บ `02_STORES`) · อ่านชีต 25 ธ.ค. 2569 · ตรวจรายการระหว่าง 3 พ.ย. 2569 – 7 พ.ย. 2569 · ขอบเขต ทั้งประเทศ จังหวัด เขต/อำเภอ แขวง/ตำบล และย่านตามทะเบียนย่านกลาง CityMETER
+CityMETER · Salon and Barber รุ่น 0.3.4 · ชุดข้อมูล Salon and Barber Thailand · แหล่ง ชีตวิจัย CityMETER (`research.TH.salon_barber` แท็บ `02_STORES`) · อ่านชีต 25 ธ.ค. 2569 · ตรวจรายการระหว่าง 3 พ.ย. 2569 – 7 พ.ย. 2569 · ขอบเขต ทั้งประเทศ จังหวัด เขต/อำเภอ แขวง/ตำบล และย่านตามทะเบียนย่านกลาง CityMETER
 
 ไฟล์ส่งออกของชีตวิจัยอยู่นอก repo (SHA-256 `bfb2d9d22eb1578efa5668879efdc415443c19bad87ef7ba52403c6ab9dbdd11` · 822 แถว) หน้าเว็บอ่านเฉพาะช่องที่ต้องใช้ ไม่มีเบอร์โทร ที่อยู่ หรือชื่อบุคคล
 
