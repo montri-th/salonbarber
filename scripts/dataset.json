@@ -16,6 +16,7 @@
  "addressColumns": [
   "address_raw"
  ],
+ "venueLinkReviewed": "candidate_confirmed_by_citymeter_review",
  "listed": [
   {
    "operating_status": [
@@ -147,7 +148,11 @@
    "id": "host_venue_id",
    "status": "host_join_status",
    "ok": [
-    "unique_registry_name_with_source_host_context"
+    "unique_registry_name_with_source_host_context",
+    "exact_primary_consumer_host_unit",
+    "matched_exact_host_context",
+    "exact_official_host_retail_directory_floor",
+    "candidate_confirmed_by_citymeter_review"
    ]
   }
  ],
@@ -164,7 +169,13 @@
    "ตราหลัก": "brand",
    "shared_chain_banner": "shared_banner"
   },
-  "darkPattern": "Preferred display surface: dark|พื้นแนะนำ: dark"
+  "darkPattern": "Preferred display surface: dark|พื้นแนะนำ: dark",
+  "pictureShowsContact": [
+   "48c4b33827bf7127099d9361a7b8d35c7e6902882d1add671b2f3df67f0039e9",
+   "5ec4a1239abe75c4a9cc766b5fff27683df15f752d3adde8b26fca557638465d",
+   "a292ae72ba50c9b8873091bb74ab1e68768cf158ba41a0c55b3ca284058a162c",
+   "fdf5ed93b9f5689b923543d3c3814e33d298dcb5d8e1af97a4db8a4af4578e19"
+  ]
  },
  "personLabel": "ร้านทำผม (ไม่แสดงชื่อบุคคล)",
  "grain": "one listing of the research master (02_STORES): a hair-salon or barber branch a source lists — a brand's own page, a booking page or a supplier's salon list — not a field-verified shopfront",

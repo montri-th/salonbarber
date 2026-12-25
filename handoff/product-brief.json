@@ -2,7 +2,7 @@
   "schemaVersion": "1.3.0",
   "documentType": "product-brief",
   "productId": "citymeter-salon-barber",
-  "productVersion": "0.2.0",
+  "productVersion": "0.2.1",
   "updatedOn": "2026-12-25",
   "language": "th-TH",
   "languages": [
@@ -13,9 +13,9 @@
   "repository": "https://github.com/montri-th/salonbarber",
   "liveUrl": "https://montri-th.github.io/salonbarber/",
   "citymeterPagesUrl": "https://citymeter.pages.dev/salonbarber/",
-  "releaseTag": "20261225-r1",
+  "releaseTag": "20261225-r2",
   "delivery": {
-    "cacheTag": "?v=20261225-r1"
+    "cacheTag": "?v=20261225-r2"
   },
   "shell": {
     "name": "citymeter-shell",
@@ -69,9 +69,9 @@
         "ราชประสงค์–ชิดลม",
         "รังสิต–ฟิวเจอร์พาร์ค"
       ],
-      "brands": 29,
+      "brands": 31,
       "totalBrands": 413,
-      "listings": 43,
+      "listings": 45,
       "totalListings": 822
     },
     "camera": "city preset (pitch 56, bearing 28) framing the three, the bottom edge above the legend (pitchedPadding)"
@@ -94,11 +94,70 @@
     "notDrawn": "a shop's unit inside the mall",
     "withoutASite": "the building the mall's own point stands in"
   },
+  "venueLinks": {
+    "rule": "by venue id, only where the research register records the link as confirmed; never a candidate, never a name",
+    "listings": 181,
+    "passTheCountRule": 165,
+    "confirmedByTheReviewOfPublicTenantRosters": 27,
+    "onTheVenuesReferencePoint": 164,
+    "venues": 102
+  },
+  "changes": {
+    "from": "0.2.0",
+    "sheetReadOn": [
+      "2026-12-25",
+      "2026-12-25"
+    ],
+    "figures": {
+      "inVenue": [
+        151,
+        181
+      ],
+      "listedInVenue": [
+        136,
+        165
+      ],
+      "venues": [
+        80,
+        102
+      ],
+      "noPoint": [
+        501,
+        481
+      ],
+      "listedNoPoint": [
+        368,
+        349
+      ],
+      "marks": [
+        265,
+        261
+      ],
+      "venueMarks": [
+        50,
+        56
+      ],
+      "inHoods": [
+        162,
+        172
+      ]
+    },
+    "kindOfSourceCorrected": {
+      "keptBySomebodyElse": 31,
+      "distributorsListOfDealers": 0
+    },
+    "ownPointFarFromTheVenue": 1,
+    "marks": {
+      "marginLeftOut": 77,
+      "notUsedBecauseThePictureShowsATelephoneNumber": 4
+    },
+    "byReview": 27
+  },
   "data": {
     "master": {
       "title": "CityMETER Salon & Barber Thailand — Research Master",
       "tab": "02_STORES",
-      "exportSha256": "2b3f6e47d48d508d3fef57b824a3df0cfe33ca440e9e9773102e6f58e061028e",
+      "exportSha256": "bfb2d9d22eb1578efa5668879efdc415443c19bad87ef7ba52403c6ab9dbdd11",
       "exportedOn": "2026-12-25",
       "rows": 822
     },
@@ -107,15 +166,15 @@
       "en": "One count per hair-salon or barber branch a source still lists, with a province; held and historical listings are not counted."
     },
     "files": {
-      "data/shops.json": "8c7aec419d53ff69bf47d8b82a5ca0b299ed7065b46db71b9382cbf753b559ab",
-      "data/neighborhoods.geojson": "86966bcd0296d14a3b1c7700dfdff77cc99f2d9e3ec1229e672de9b8a50e3486",
-      "data/provinces.geojson": "4402ac8a11e804e19785db36f01ec362dee808b31b4ed7727f065a9a6be7cf1c",
-      "data/venue-buildings.geojson": "0e0f053e8a68b6b7fd8b58592be1e36d46d815cad7640f9a974dbf8ece31b664",
-      "data/brand-logos.json": "0c01efd1b34052aadcf0661ccbe311a63f808ff8f5dc0213b293a1cc74fe834b",
-      "data/venue-logos.json": "57265f28aeccce1bb61a6ca2ba235902fa54f2593ca721331fda8df3d6e79569",
-      "assets/brand-logos.svg": "b57ca02d19236cd5766841a417d4631e6ccef027c54a99fd60dd7029d3dd6b83",
-      "assets/venue-logos.svg": "de5eeb2bc59580d61047bf09db27ff10e9109a7332e53c4ada46b15c2ec9908e",
-      "assets/brand-logos-manifest.json": "851a285e60f570a825919242a29f3e80c2995167638a74bb5d7b3ee0374cb67a"
+      "data/shops.json": "7a384edbb14aa7ae6eacd4593032fa801b2c0435a4ce84c5b8df43ccf74f1672",
+      "data/neighborhoods.geojson": "88f116cf7a02479289acbcc218d44cbd4e8ce5208a5d752be36c9a34ed25cbc3",
+      "data/provinces.geojson": "136ca280e53e42bd6b2bf97ef927f52952c6b7e1fe2c97560d46d94c942562b4",
+      "data/venue-buildings.geojson": "8d1e51f9dccaba52e39ed0ea5649a7860e535e0f368a1c91c65bc3fce015a2a5",
+      "data/brand-logos.json": "4ee7b7272bb9cd38f012ef9f871c84d70b5479691db60b0f5516775fabf8c5f5",
+      "data/venue-logos.json": "d4f620cca0cfddc0efc76239a28a33063169ddc2c550dc3704e6e52e6d2ccc7d",
+      "assets/brand-logos.svg": "09bfe1ee7c1fdb2bc902cf262348f42311a6719be36b2d470564b813c29ebb1a",
+      "assets/venue-logos.svg": "dc15bbeca71b876c809ccb1d11917d1bd18e01cb23a9500b683a10b1b42f136d",
+      "assets/brand-logos-manifest.json": "1d7d011435bf0a7f5b2162a8292ed29edebd3cf8c7ceb4cd118e4d2a9546d279"
     },
     "counts": {
       "records": 822,
@@ -123,18 +182,18 @@
       "waiting": 155,
       "withProvince": 789,
       "outOfTotals": 0,
-      "placed": 321,
+      "placed": 341,
       "placedBy": {
-        "venue": 143,
-        "own": 175,
+        "venue": 164,
+        "own": 174,
         "unverified": 3
       },
       "brands": 413,
       "listedBrands": 389,
       "provinces": 44,
-      "venues": 80,
+      "venues": 102,
       "neighbourhoods": 60,
-      "inNeighbourhoods": 162,
+      "inNeighbourhoods": 172,
       "segments": {
         "salon": 523,
         "barber": 173,
@@ -170,17 +229,19 @@
   "logos": {
     "brands": {
       "onPage": 413,
-      "withMark": 265,
-      "ownMark": 263,
+      "withMark": 261,
+      "ownMark": 259,
       "markOfAnotherParty": 2,
       "notShown": {
-        "no_file_in_register": 148
+        "no_file_in_register": 148,
+        "picture_shows_contact": 4
       },
-      "spriteBytes": 1590074
+      "marginLeftOut": 77,
+      "spriteBytes": 1642627
     },
     "venues": {
-      "withMark": 50,
-      "of": 80
+      "withMark": 56,
+      "of": 102
     },
     "rights": "marks belong to their owners; collecting a file is not a trademark licence"
   },
