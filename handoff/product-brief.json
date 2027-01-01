@@ -2,7 +2,7 @@
   "schemaVersion": "1.3.0",
   "documentType": "product-brief",
   "productId": "citymeter-salon-barber",
-  "productVersion": "0.3.11",
+  "productVersion": "0.3.12",
   "updatedOn": "2027-01-01",
   "language": "th-TH",
   "languages": [
@@ -13,13 +13,13 @@
   "repository": "https://github.com/montri-th/salonbarber",
   "liveUrl": "https://montri-th.github.io/salonbarber/",
   "citymeterPagesUrl": "https://citymeter.pages.dev/salonbarber/",
-  "releaseTag": "20270101-r1",
+  "releaseTag": "20270101-r4",
   "delivery": {
-    "cacheTag": "?v=20270101-r1"
+    "cacheTag": "?v=20270101-r4"
   },
   "shell": {
     "name": "citymeter-shell",
-    "version": "0.14.0"
+    "version": "0.15.0"
   },
   "builtFrom": {
     "repository": "https://github.com/montri-th/opticalshops",
@@ -51,7 +51,7 @@
     "rule": "every listing of the research register is shown with its status (at the owner's request, release 0.2.0)",
     "records": 822,
     "passTheCountRule": 667,
-    "withoutAProvince": 33,
+    "withoutAProvince": 30,
     "outOfTotals": 0,
     "positionNotVerified": 3
   },
@@ -66,10 +66,10 @@
       "read": "one province at a time, when it is opened"
     },
     "listings": {
-      "withProvince": 789,
-      "withDistrict": 338,
-      "withSubdistrict": 338,
-      "withoutAUsablePoint": 451,
+      "withProvince": 792,
+      "withDistrict": 406,
+      "withSubdistrict": 406,
+      "withoutAUsablePoint": 386,
       "pointInAnotherDistrict": 0,
       "pointOutsideTheOutlines": 0
     }
@@ -97,7 +97,7 @@
         "Nonthaburi",
         "Chon Buri"
       ],
-      "listings": 559,
+      "listings": 562,
       "totalListings": 822
     },
     "rule": "share of distinct brands held by the three registry neighbourhoods with most brands (union, a brand counted once), per selection; under 25 % the three provinces with most listings",
@@ -112,9 +112,9 @@
         "ราชประสงค์–ชิดลม",
         "รังสิต–ฟิวเจอร์พาร์ค"
       ],
-      "brands": 31,
+      "brands": 33,
       "totalBrands": 413,
-      "listings": 45,
+      "listings": 48,
       "totalListings": 822
     },
     "camera": "city preset (pitch 56, bearing 28) framing the three, the bottom edge above the legend (pitchedPadding)"
@@ -162,8 +162,8 @@
     "master": {
       "title": "CityMETER Salon & Barber Thailand — Research Master",
       "tab": "02_STORES",
-      "exportSha256": "e83bbdd033c9dcee204587edc896900498b7734aabe30d970bbd30c125b1b344",
-      "exportedOn": "2026-12-26",
+      "exportSha256": "64f015d3cb4004c18648ba45191e757f3152e69f04dbde2c999f1b5dd2fb486e",
+      "exportedOn": "2027-01-01",
       "rows": 822
     },
     "countRule": {
@@ -171,10 +171,10 @@
       "en": "One count per hair-salon or barber branch a source still lists, with a province; held and historical listings are not counted."
     },
     "files": {
-      "data/shops.json": "4381c2def1c3030fa5b3a6188c2f7c15513caab8cf2136e33dcbfe776ab65e02",
-      "data/neighborhoods.geojson": "2e41c2d1477aa8351184df1bdbfa77700868477430d669daf3cf83f8b7a12ba1",
-      "data/provinces.geojson": "366d599b4b6233b787fcd19c6dbbfedeaec112da044eb88d85feba93cc4d1ceb",
-      "data/venue-buildings.geojson": "79900b645e7640ca27302cc28441aa2e531182ec9e4e0083255fde2668f1d018",
+      "data/shops.json": "5401b6b30db6fab95aa4311ba0f8c820affe049f455b90d2b2953c2ba433da46",
+      "data/neighborhoods.geojson": "83c3c4582371baa6c42205ac9615e346b3a5a10419e7f431434f46ecc900bde0",
+      "data/provinces.geojson": "c53957d13d552570f7331b2c7cc0943a9dbba20f9555aa31e0ff2239dcbdc6b9",
+      "data/venue-buildings.geojson": "4393fdc12c16c748b9c85bf6c3a28b9194d3124957fbf92d4ae2db97193424e0",
       "data/brand-logos.json": "1b69b556d5597224370cb4b95a8713fbe37b60e1065bd5b3f659fe7e170c2fb8",
       "data/venue-logos.json": "a9efb8239fa44b30d57759299e949ad2e93606c790e5a4ce53e28d88d9a2ea4a",
       "assets/brand-logos.svg": "09bfe1ee7c1fdb2bc902cf262348f42311a6719be36b2d470564b813c29ebb1a",
@@ -185,20 +185,21 @@
       "records": 822,
       "listed": 667,
       "waiting": 155,
-      "withProvince": 789,
+      "withProvince": 792,
       "outOfTotals": 0,
-      "placed": 341,
+      "placed": 409,
       "placedBy": {
         "venue": 164,
-        "own": 174,
+        "host": 67,
+        "own": 175,
         "unverified": 3
       },
       "brands": 413,
       "listedBrands": 389,
       "provinces": 44,
       "venues": 108,
-      "neighbourhoods": 60,
-      "inNeighbourhoods": 172,
+      "neighbourhoods": 90,
+      "inNeighbourhoods": 262,
       "segments": {
         "salon": 523,
         "barber": 173,
@@ -221,7 +222,7 @@
       "2026-11-03",
       "2026-11-07"
     ],
-    "exportedOn": "2026-12-26"
+    "exportedOn": "2027-01-01"
   },
   "areaContext": {
     "measure": "population",
